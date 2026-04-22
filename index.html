@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Evergreen | Especialidad y Dulces</title>
+    <!-- Fuentes de Google: 'Playfair Display' para títulos elegantes y 'Inter' para textos limpios -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Iconos de redes sociales FontAwesome v6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header class="navbar">
+        <div class="logo-container">
+         vi
+             <!-- NOTA: El enlace te redirige al inicio al tocar el logo -->
+            <a href="#inicio">
+                <img src="Fotos/Logo Transparente.webp" alt="Logo de Café Evergreen" class="nav-logo">
+            </a>
+        </div>
+        <nav>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </header>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Café Evergreen</h1>
+            <p>Disfruta de la mejor repostería y el café más puro en un ambiente fresco y relajante.</p>
+            <a href="#menu" class="btn-primary">Ver Menú</a>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Nosotros -->
+    <section id="nosotros" class="about">
+        <!-- Decoraciones flotantes abstractas -->
+        <div class="decor-pattern leaf-1">🍃</div>
+        <div class="decor-pattern bean-1 bean">🫘</div>
+        <div class="decor-pattern leaf-2">🌿</div>
+        
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Nuestra Esencia</h2>
+                    <p>En Café Evergreen, creemos que cada taza cuenta una historia. Nos enorgullece ofrecerte dulces horneados con cariño todos los días: desde nuestras deliciosas galletas y suaves ponques, hasta las tradicionales y elegantes tortas venezolanas.</p>
+                    <p>Déjate envolver por nuestro espacio relajante donde los tonos madera y la naturaleza se unen para brindarte un momento inolvidable.</p>
+                </div>
+                <div class="about-image">
+                    <img src="Fotos/Cafeteria.webp" alt="Interior acogedor de Café Evergreen" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cafetería Rodante -->
+    <section class="rodante about" style="background-color: var(--color-brown-dark); color: var(--color-beige);">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="Fotos/Cafe Evergreen rodante.webp" alt="Café Rodante de Café Evergreen" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <h2 style="color: var(--color-gold);">Nuestra Cafetería Rodante</h2>
+                    <p>No solo nos encuentras en nuestro local. ¡Nuestro Café Rodante lleva el mejor sabor de Café Evergreen directamente a donde estés!</p>
+                    <p>Ideal para eventos, ferias y para disfrutar al aire libre de nuestro delicioso café y repostería recién horneada. Esté atento a nuestras redes para saber dónde estaremos esta semana.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Menú -->
+    <section id="menu" class="menu-section">
+        <!-- Decoraciones flotantes abstractas -->
+        <div class="decor-pattern bean-2 bean">🫘</div>
+        <div class="decor-pattern leaf-3">🍃</div>
+        <div class="decor-pattern bean-3 bean">☕</div>
+
+        <div class="container">
+            <div class="menu-card">
+                <h2 class="menu-title">Nuestro Menú</h2>
+                <div class="menu-grid">
+                
+                <!-- Categoría Cafés -->
+                <div class="menu-category">
+                    <h3>Cafetería Clásica</h3>
+                    <div class="menu-item-list">
+                        <div class="menu-item">
+                            <span class="item-name">Espresso</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$1.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Café Latte</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$3.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Cappuccino</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$3.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Americano</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$2.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Cold Brew</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$4.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría Dulces Tradicionales -->
+                <div class="menu-category">
+                    <h3>Para Acompañar</h3>
+                    <div class="menu-item-list">
+                        <div class="menu-item">
+                            <span class="item-name">Galleta Chocochips</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$1.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Ponque Vainilla</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$2.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Ponque Marmoleado</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$3.00</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Brownie Melcochudo</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$3.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría Tortas -->
+                <div class="menu-category full-width">
+                    <h3>Tortas Completas y Raciones</h3>
+                    <div class="menu-image-gallery">
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&q=80&w=600" alt="Torta de Chocolate" loading="lazy">
+                            <h4>Torta de Chocolate</h4>
+                            <p>Bizcocho húmedo, full chocolate.</p>
+                            <span class="price">$5.00 / porción</span>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&q=80&w=600" alt="Ponquesitos" loading="lazy">
+                            <h4>Ponquesitos Decorados</h4>
+                            <p>Suaves y esponjosos cupcakes de vainilla.</p>
+                            <span class="price">$3.50 / pack</span>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&q=80&w=600" alt="Torta de Fresas" loading="lazy">
+                            <h4>Torta de Fresas</h4>
+                            <p>Bizcocho suave con fresas enteras frescas.</p>
+                            <span class="price">$4.50 / porción</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto">
+        <div class="footer-container">
+            <div class="footer-info">
+                <img src="Fotos/Logo Transparente.webp" alt="Logo Café Evergreen" style="max-height: 80px; margin-bottom: 15px; filter: drop-shadow(1px 1px 2px rgba(0,0,0,0.5));">
+                <p>Donde el café fluye y las sonrisas crecen.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Visítanos</h4>
+                <p>Av. Principal, Edif. Los Pinos, Local 4</p>
+                <p>Caracas, Venezuela</p>
+                <p>📞 <a href="tel:+589991234567" style="color: inherit; text-decoration: none;">+58 (999) 123-4567</a></p>
+                <p>✉️ <a href="mailto:hola@cafeevergreen.com" style="color: inherit; text-decoration: none;">hola@cafeevergreen.com</a></p>
+            </div>
+            <div class="footer-socials">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i> Instagram</a><br>
+                    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f" aria-hidden="true"></i> Facebook</a><br>
+                    <a href="https://tiktok.com/" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok" aria-hidden="true"></i> TikTok</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Café Evergreen. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
